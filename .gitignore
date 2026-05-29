@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+*.db
+*.csv
+*.rar
+.DS_Store
+*.log
+.vscode/
+.idea/

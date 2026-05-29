@@ -1,0 +1,30 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "src": "src/pages/Index.tsx"
+    }
+  ],
+  "components": [
+    {
+      "name": "ChartRenderer",
+      "src": "src/components/ChartRenderer.tsx",
+      "route": "/preview/chart-renderer"
+    },
+    {
+      "name": "ChatInput",
+      "src": "src/components/ChatInput.tsx",
+      "route": "/preview/chat-input"
+    },
+    {
+      "name": "MessageBubble",
+      "src": "src/components/MessageBubble.tsx",
+      "route": "/preview/message-bubble"
+    },
+    {
+      "name": "ThinkingProcess",
+      "src": "src/components/ThinkingProcess.tsx",
+      "route": "/preview/thinking-process"
+    }
+  ]
+}
